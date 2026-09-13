@@ -50,18 +50,19 @@
 
 ## 💼 Professional Experience
 
-### AI Intern 
-**[Wire Cloud Metrics](https://www.wiremetrics.in/)** • Sep 2025 – Present  
+## 💼 Professional Experience
 
-### Data Associate L1
-**[Infotact Solutions](https://infotact.in/)** • Jul 2025 – Present  
+### Software Engineer
 
-- Developed backend systems and automation tools using Python, integrating with databases, web frameworks, and third-party services.
-- Wrote clean, modular code for APIs, scripts, and data processing tasks using libraries like Flask, Django, Pandas, and NumPy.
-- Participated in code reviews, maintained documentation, and ensured software stability through testing and debugging.
-- Delivered projects on time by analyzing user requirements and building maintainable, high-performance solution
+**Skysecure Technologies Private Limited** • *[Add Start Date] – Present*
 
-**Tech Stack:** `Express.js` `MongoDB` `Node.js` `React.js` ` Next.js` `Web Design` `NoSQL` `RESTful WebServices`
+* Develop and maintain scalable software solutions, contributing to the design, implementation, testing, and deployment of production-ready applications.
+* Work on AI-powered applications, backend services, APIs, and modern web technologies to build efficient and reliable software systems.
+* Collaborate with cross-functional teams to understand requirements, troubleshoot issues, and deliver high-quality features within project timelines.
+
+**Tech Stack:** `Python` `FastAPI` `React.js` `Node.js` `AI/ML` `LangChain` `LangGraph` `REST APIs` `MongoDB` `Git` `Docker`
+
+
 
 ### Software Development Intern  
 **[YugaYatra Retail OPC Pvt. Ltd](https://yugayatraretail.com/)** • Jul 2025 – Sep 2025 
