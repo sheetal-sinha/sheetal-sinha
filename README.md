@@ -76,6 +76,8 @@
 
 ### Web Development Intern
 
+Natwest Software Engineer -B6
+
 **[Unified Mentor Private Limited](https://www.unifiedmentor.com/)** • Jul 2025 – Aug 2025
 - Developed and maintained full-stack web applications using modern front-end and back-end technologies.
 - Identified and resolved bugs to ensure optimal functionality and performance of web applications.
