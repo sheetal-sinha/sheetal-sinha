@@ -64,14 +64,7 @@
 
 
 
-### Software Development Intern  
-**[YugaYatra Retail OPC Pvt. Ltd](https://yugayatraretail.com/)** • Jul 2025 – Sep 2025 
 
-- Designed digital assets and user interfaces using Canva, contributing to project branding and visual consistency.
-- Worked on real-time client projects via Upwork, gaining experience in project delivery and client communication in a professional setting.
-- Contributed to live projects on platforms like Amazon and Flipkart, learning the technical and business workflows of e-commerce operations.
-
-**Tech Stack:** `Express.js` `MongoDB` `Node.js` `React.js` ` Next.js` `Web Design` `NoSQL` `RESTful WebServices`
 
 
 ### Web Development Intern
