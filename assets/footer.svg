@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Thanks for stopping by · let's build something reliable">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E0F33"/>
+      <stop offset="0.5" stop-color="#3E1F5C"/>
+      <stop offset="1" stop-color="#1E0F33"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C7A6FF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#C7A6FF"/>
+      <stop offset="1" stop-color="#C7A6FF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fglow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <style>
+      .w { animation: drift 4s linear infinite; }
+      @keyframes drift { to { stroke-dashoffset: -60; } }
+      .tw { animation: tw 3s ease-in-out infinite; }
+      @keyframes tw { 0%,100% { opacity: 0.4; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+  <rect x="1" y="1" width="1198" height="128" rx="16" fill="url(#fbg)" stroke="#7E57C2" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="600" y="50" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#EDE7F6">Thanks for stopping by · let's build something reliable 💜</text>
+  <path class="w" d="M40 95 C 200 70, 340 115, 500 92 S 800 70, 960 95 S 1120 105, 1160 90" fill="none" stroke="url(#wave)" stroke-width="2" stroke-dasharray="6 6"/>
+  <circle cx="1080" cy="100" r="7" fill="#B39DDB" opacity="0.6" filter="url(#fglow)" class="tw"/>
+  <circle cx="1080" cy="100" r="3.5" fill="#EDE7F6"/>
+  <circle cx="160" cy="80" r="2" fill="#D1C4E9" class="tw"/>
+  <circle cx="420" cy="104" r="1.8" fill="#D1C4E9" class="tw"/>
+  <circle cx="760" cy="76" r="2" fill="#D1C4E9" class="tw"/>
+</svg>
