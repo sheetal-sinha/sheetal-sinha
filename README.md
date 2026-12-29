@@ -1,10 +1,11 @@
+
 <p align="center">
-  <img src="assets/hero.svg" alt="TVS Nikhila — Backend Engineer · Java & Spring Boot · Real-Time Systems" width="100%">
+  <img src="assets/hero.svg" alt="Sheetal Sinha — Backend Engineer · Java & Spring Boot · Real-Time Systems · Batch 2022–2026" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/nikhila-tvs-534378366"><img src="https://img.shields.io/badge/LinkedIn-Nikhila_TVS-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tvsnikhila@gmail.com"><img src="https://img.shields.io/badge/Email-tvsnikhila%40gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="[SHEETAL_LINKEDIN_URL]"><img src="https://img.shields.io/badge/LinkedIn-Sheetal_Sinha-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:[SHEETAL_EMAIL]"><img src="https://img.shields.io/badge/Email-Sheetal_Sinha-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to SWE internships">
 </p>
 
