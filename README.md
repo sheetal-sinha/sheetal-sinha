@@ -76,7 +76,7 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 
 | | |
 |---|---|
-| 💡 **Argonyx Hackathon**, RV University | Built an AI outfit recommendation assistant in a 4-member team |
+| 💡 **CodeSecure 2025 by HackerEarth**| Developed a centralized SharePoint-based LMS with end-to-end workflows for employee certification management, learning resource distribution, enrollment, and progress tracking.
 | 🧩 **150+ DSA problems** | Solved on LeetCode and GeeksforGeeks |
 | 🟪 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
 | ☕ **Fundamentals of Java Programming** | Board Infinity (Coursera) |
