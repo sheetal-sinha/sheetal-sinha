@@ -6,7 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/nikhila-tvs-534378366"><img src="https://img.shields.io/badge/LinkedIn-Sheetal_Sinha-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="sheetal14sinha123@gmail.com"><img src="https://img.shields.io/badge/Email-sheetal14sinha123@gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to Software Development Roles">
+  <img src="https://img.shields.io/badge/Open_to-SWE_Roles-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to Software Development Roles">
 </p>
 
 ## 🛠️ Tech Stack
