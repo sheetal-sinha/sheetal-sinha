@@ -1,218 +1,112 @@
-# <p align="center">
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=36&pause=1200&color=00FF00&center=true&vCenter=true&width=900&lines=Hi+I'm+Sheetal+Sinha;Welcome+to+my+Github+Profile;Building+Systems+That+Never+Fail&background=000000" alt="Typing Banner" />
-
-
-
-## 🛠️ Skills & Technologies
-### Programming Languages  
-![](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)  
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-
-### Frameworks & Libraries  
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) 
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white) 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![REST API](https://img.shields.io/badge/REST%20API-4A90E2?style=for-the-badge&logo=swagger&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)  
-
-### Artificial Intelligence & Machine learning
-![Deep Learning](https://img.shields.io/badge/Deep%20Learning-2C3E50?style=for-the-badge)
-![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-8E44AD?style=for-the-badge&logo=googletranslate&logoColor=white)
-![Reinforcement Learning](https://img.shields.io/badge/Reinforcement%20Learning-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-4285F4?style=for-the-badge&logo=googlelens&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-34495E?style=for-the-badge)
-
-### ☁️ Cloud & Database  
-![Microsoft Azure](https://img.shields.io/badge/Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white) 
-![Azure SQL Database](https://img.shields.io/badge/Azure%20SQL%20Database-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) 
-![Azure App Services](https://img.shields.io/badge/Azure%20App%20Services-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white) 
-![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white) 
-![SQL](https://img.shields.io/badge/SQL%20Database-CC2927?style=for-the-badge&logo=postgresql&logoColor=white)
-![PL/SQL](https://img.shields.io/badge/PL%2FSQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-
-### 🛠 Version Control & Project Management  
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) 
-![Agile](https://img.shields.io/badge/Agile-2496ED?style=for-the-badge&logo=scrumalliance&logoColor=white) 
-![JIRA](https://img.shields.io/badge/JIRA-0052CC?style=for-the-badge&logo=jira&logoColor=white)  
-
-
-## 💼 Professional Experience
-
-## 💼 Professional Experience
-
-### Software Engineer
-
-**Skysecure Technologies Private Limited** • *[Add Start Date] – Present*
-
-* Develop and maintain scalable software solutions, contributing to the design, implementation, testing, and deployment of production-ready applications.
-* Work on AI-powered applications, backend services, APIs, and modern web technologies to build efficient and reliable software systems.
-* Collaborate with cross-functional teams to understand requirements, troubleshoot issues, and deliver high-quality features within project timelines.
-
-**Tech Stack:** `Python` `FastAPI` `React.js` `Node.js` `AI/ML` `LangChain` `LangGraph` `REST APIs` `MongoDB` `Git` `Docker`
-
-
-
-
-
-
-### Web Development Intern
-
-Natwest Software Engineer -B6
-
-**[Unified Mentor Private Limited](https://www.unifiedmentor.com/)** • Jul 2025 – Aug 2025
-- Developed and maintained full-stack web applications using modern front-end and back-end technologies.
-- Identified and resolved bugs to ensure optimal functionality and performance of web applications.
-- Collaborated with cross-functional teams to implement user-centric features and enhancements.
-- Integrated client-side interfaces with server-side APIs for seamless and responsive user experiences.
-
-**Tech Stack:** `Express.js` `MongoDB` `Node.js` `React.js` ` Next.js` `Web Design` `NoSQL` `RESTful WebServices`
-
-### Software Developer Intern  
-**[InternPro](https://www.internpro.tech/)** • Jun 2025 – Jul 2025
-- Developed a Real Estate Property Management Web Application using MERN, enabling users to list, view, and manage property listings efficiently on a centralized platform.
-- Designed intuitive UI/UX interfaces using React.js with responsive design principles, ensuring seamless navigation and user engagement across both desktop and mobile devices. Integrated visual cues and smart layouts to enhance the user journey.
-- Implemented backend functionality using Node.js and Express.js, creating secure RESTful APIs for managing property data, user accounts, and admin controls. Used MongoDB as the NoSQL database to store structured property information with efficient querying and filtering capabilities.
-
-**Tech Stack:** `Express.js` `MongoDB` `Node.js` `React.js` ` Next.js` `Web Design` `NoSQL` `RESTful WebServices`
- 
-### Android Development Intern  
- **[CodeClause](https://codeclause.com/)** • May 2024 – Jun 2024  
-- Built a Music Player Android app in Java using Android Studio, enabling users to play, pause, and navigate songs from local storage.
-- Integrated MediaPlayer API, ContentResolver, and RecyclerView to fetch and display audio files in a dynamic playlist.
-- Designed a clean and responsive UI with custom layouts and ListView adapters, enhancing overall user experience.
-
-**Tech Stack:** `Java` `Debugging` `Android Studio` 
-
-
-## 🔬 Projects  
-
-### 🌫️ Pollution Predictor (2025) 
-
-A Machine Learning Model forecasting air quality  
-
-<img src="https://github.com/user-attachments/assets/4182585e-dbc2-4283-8a4a-a5785a50de41" width="200" align="right" style="margin-left: 20px; margin-top: 20px; margin-bottom: 20px;"/>
-
-- 🏗️ **Designed and deployed a machine learning-powered web application for real-time air quality forecasting, addressing rising concerns over public health and climate change..**  
-- 📊 **Leveraged historical AQI, PM2.5, and PM10 datasets with advanced feature engineering to train deep learning models, enabling accurate future pollution predictions.**  
-- ⚡ **Integrated TensorFlow.js for seamless browser-based real-time inference, ensuring fast, accessible, and scalable deployment.**
-  
-**Tech Stack:** `TensorFlow.js` `Python` `JupyterNotebook` `Keras` `Pandas` `Deep Neural Networks` 
-
-### 🧬 Pedigree Chart Inheritance Predictor (2025)
-TensorFlow-Powered Machine Learning Model for Classifying Pedigree Charts into Autosomal Dominant, Autosomal Recessive, X-Linked Dominant, X-Linked Recessive Y-Linked Dominant, & Y-Linked Recessive Inheritance Pattern.
-
-<img src="https://github.com/user-attachments/assets/ce676ac9-ac9e-4e96-8c37-abd7ecded036" width="200" align="right" style="margin-left: 20px; margin-top: 20px; margin-bottom: 20px;"/>
-
-- 🛠️ **Built a custom pedigree chart dataset modeling autosomal dominant/recessive, X-linked dominant/recessive, and Ylinked dominant/recessive inheritance patterns.**
-- 📈 **Trained and optimized a TensorFlow classification model with preprocessing, normalization, and one-hot encoding ,using the Adam optimizer for faster convergence.**  
-- 🎯 **Applied hyperparameter tuning and cross-validation, achieving 94% accuracy in predicting inheritance patterns on unseen data.**
-  
-**Tech Stack:** `TensorFlow.js` `Python` `JupyterNotebook` `Keras` `Pandas` `Convolutional Neural Networks` 
-
-### 🏥 Medisure Health Flutter Application (2024)
-A Flutter app for IoT based Arduino nano non-invasive device for comprehensive blood glucose monitoring.
-
-<img align="right" src="https://github.com/user-attachments/assets/b74aebe3-b068-4b33-84a3-1488b0b525c7" width="200" align="right" style="margin-left: 20px; margin-top: 20px; margin-bottom: 20px;"/>
-
-- 📱 **Developed an end-to-end industrial IoT health monitoring app using Flutter/Dart with Firebase for real-time sync.**
-- </> **Applied Concepts of Software Engineering Like SDLC Prototype Model in development, achieving 95% alignment with objectives and improving development efficiency by 40% through iterative prototype refinement.**  
-- ⚡ **Conducted performance optimization tests, improving system efficiency by 30%.**
-
-**Tech Stack:** `Flutter` `Dart` `Software Engineering` `Google Firebase` `Firestone` `RestAPI`  
-
-### 🍽️ Date Night Dine (2024)
-Flutter app for table reservation database management
-
-
-<img src="https://github.com/user-attachments/assets/84a06f73-fc8b-441a-9181-ad3c42ee75a6" width="200" align="right" style="margin-left: 20px; margin-top: 20px; margin-bottom: 20px;"/>
-
-- 📱 **Developed a cross-platform mobile application using Flutter and Dart, integrating Firebase for real time data synchronization and authentication, which enhanced user engagement by 30%.**
-- 🎨 **Designed intuitive UI/UX for Table reservation based mobile app, resulting in 25 % increase in user satisfaction and a 20 % reduction in user churn.**  
-- 🔗 **Implemented REST APIs for seamless communication between mobile app and Backend services, reducing data retrieval time by 50 %.**
-
-**Tech Stack:** `Flutter` `Dart` `JSON` `Google Firebase` `Firestone` `RestAPI`  
-
-## 🎓 Education 
-<img src="https://github.com/user-attachments/assets/4e61b482-4888-4749-9670-f0cebd7b372f" alt="Manipal University Logo" width="150" align="right"/>
-
-- Bachelor of Technology, Computer Science and Engineering 
-- Minor Specialization in Computational Intelligence
-
-**Manipal Institute of Technology**  • 2022 – 2026
-- **Relevant Coursework:**
-  - Data Structures & Algorithms
-  - Object Oriented Programming
-  - Operating Systems 
-  - Computer Networks
-  - Soft Computing Paradigms
-  - Artificial Intelligence 
-  - Machine Learning
-  - Computer Vision
-  - Parallel Computing
-  - Blockchain Technology
-  
-## 📝 Publications
-- **Pollution Predictor** : A machine Learning Model For Forecasting Air Quality (Minor Project Publication )
-- **Medisure Type 2 Diabetes Predictor** (Undergoing)
-
-## 💡 Patents
-- IN23/2404 **Application No. 202441091887** Device and method for monitoring blood parameters of a user (Early Publication available)
-
-## 📈 GitHub Stats & Activity  
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=sheetal-sinha&show_icons=true&theme=radical" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sheetal-sinha&layout=compact&theme=radical" />
+  <img src="assets/hero.svg" alt="TVS Nikhila — Backend Engineer · Java & Spring Boot · Real-Time Systems" width="100%">
 </p>
 
-### 📊 Contribution Graph  
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sheetal-sinha&theme=react-dark" />
+  <a href="https://www.linkedin.com/in/nikhila-tvs-534378366"><img src="https://img.shields.io/badge/LinkedIn-Nikhila_TVS-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:tvsnikhila@gmail.com"><img src="https://img.shields.io/badge/Email-tvsnikhila%40gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to SWE internships">
 </p>
 
-### 🔥 GitHub Streaks  
+## 💜 About me
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sheetal-sinha&theme=radical" />
+I'm a Computer Science undergraduate at **Manipal Institute of Technology, Bengaluru** (2024–2028) who enjoys the backend side of software: APIs, data stores and the plumbing that keeps systems fast and reliable.
 
-### 🏆 GitHub Achievements  
-<a href="https://github.com/rutvikbarbhai?tab=achievements" title="YOLO">
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="100" alt="YOLO">
-</a>
+- 🔧 I build with **Java and Spring Boot**, and care about concurrency, caching and fault tolerance
+- 🧪 I write tests for what I build (JUnit, pytest) and document my design decisions
+- 🤖 I use AI tools to move faster, and review and validate everything they produce
+- ♟️ Off-screen, I volunteer at FIDE-rated rapid chess tournaments at MIT Bengaluru
 
+## 🔮 Featured projects
 
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Real-Time Messaging System</h3>
+      <p>Real-time messaging backend with JWT-authenticated WebSockets, Redis Pub/Sub for message brokering and PostgreSQL for persistence, with retries and delivery-state tracking.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>WebSockets</code> <code>Redis</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>URL Shortener Service</h3>
+      <p>REST API with Base62 short codes, a Redis cache-aside layer in front of an indexed MySQL table, link expiry, and JUnit and Postman tests.</p>
+      <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>MySQL</code> <code>JUnit</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>AI App Idea Interpreter</h3>
+      <p>Turns plain-language app ideas into validated technical specs using the OpenAI API, and automatically repairs malformed LLM output.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Pydantic</code> <code>pytest</code></p>
+      <p><a href="https://github.com/tvsnikhila/app-idea-interpreter"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>BizIntel: BI &amp; Analytics Platform</h3>
+      <p>End-to-end business intelligence platform: an automated ETL pipeline cleans messy CSV/Excel files into a PostgreSQL star schema, served through a FastAPI API to React dashboards with sales forecasting, customer segmentation, anomaly detection and explainable recommendations. 158 tests, 94.5% coverage.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
+      <p><a href="https://github.com/tvsnikhila/BizIntel"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Engage AI</h3>
+      <p>Mood-based productivity assistant that suggests what to do next from your mood, exam schedule and tasks, with a gamified progress dashboard (XP, streaks) and an AI mood coach powered by Google Gemini.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
+      <p><a href="https://github.com/tvsnikhila/Engage_AI"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Krishi Sakhi</h3>
+      <p>AI farming assistant for Kerala farmers with English/Malayalam voice translation, farm profiles, AI crop advisories and activity logging.</p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
+      <p><a href="https://github.com/tvsnikhila/Krishi-Sakhi"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+    </td>
+  </tr>
+</table>
 
-## 🏆 Achievements  
+<p align="center"><b>More repositories</b></p>
 
-**<img src="https://github.com/user-attachments/assets/d3a7713c-0fa3-4fba-a8b3-1cb60e4dafce"  height="20px" style="position: bottom;">  93 %tile – JEE Mains**
+<p align="center">
+  <a href="https://github.com/tvsnikhila/PrimeStock"><img src="https://img.shields.io/badge/PrimeStock-B39DDB?style=for-the-badge&logo=github&logoColor=3E1F5C" alt="PrimeStock"></a>
+  <a href="https://github.com/tvsnikhila/hotel-management-system"><img src="https://img.shields.io/badge/Hotel_Management_System-9575CD?style=for-the-badge&logo=github&logoColor=white" alt="Hotel Management System"></a>
+  <a href="https://github.com/tvsnikhila/SIH"><img src="https://img.shields.io/badge/SIH-7E57C2?style=for-the-badge&logo=github&logoColor=white" alt="SIH"></a>
+</p>
 
-**<img src="https://github.com/user-attachments/assets/d3a7713c-0fa3-4fba-a8b3-1cb60e4dafce"  height="20px" style="position: bottom;">  5240 Rank – All India Manipal Entrance Exam (MU-OET)**
+## 🏆 Achievements & certifications
 
-**<img src="https://github.com/user-attachments/assets/d3a7713c-0fa3-4fba-a8b3-1cb60e4dafce"  height="20px" style="position: bottom;">  NTSE Stage 1 Qualified**
+| | |
+|---|---|
+| 💡 **Argonyx Hackathon**, RV University | Built an AI outfit recommendation assistant in a 4-member team |
+| 🧩 **150+ DSA problems** | Solved on LeetCode and GeeksforGeeks |
+| 🟪 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
+| ☕ **Fundamentals of Java Programming** | Board Infinity (Coursera) |
+| ☁️ **Azure Fundamentals** | Microsoft (Coursera) |
 
+## 🛠️ Tech stack
 
----
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,js,ts,spring,fastapi,postgres,mysql,redis,docker,git,linux,postman,pytorch&perline=8" alt="Java, Python, C++, JavaScript, TypeScript, Spring, FastAPI, PostgreSQL, MySQL, Redis, Docker, Git, Linux, Postman, PyTorch">
+</p>
 
-## 📜 Certifications  
+| Area | Technologies |
+|---|---|
+| **Languages** | Java · Python · C · C++ · JavaScript · SQL |
+| **Backend** | Spring Boot · FastAPI · REST APIs · WebSockets · API design |
+| **Data** | PostgreSQL · MySQL · Redis · database indexing |
+| **Systems** | Concurrency · multithreading · caching · Pub/Sub · fault tolerance |
+| **Testing & tools** | JUnit · pytest · Postman · load testing · Git · Docker · Linux |
+| **AI** | OpenAI API · prompt engineering · Hugging Face · PyTorch · GitHub Copilot |
 
-- Microsoft Azure AI Fundamentals & Gen AI  
-- Google Cloud: Dart Programming & Flutter Development  
-- Google Project Management (Coursera)  
-- IBM Data Science Analyst  
-- Udemy: Java Microservices, Spring Boot, CI/CD  
+## 📈 Contribution activity
 
----
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tvsnikhila/tvsnikhila/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tvsnikhila/tvsnikhila/output/github-contribution-grid-snake.svg">
+    <img alt="Animation of my real GitHub contribution graph" src="https://raw.githubusercontent.com/tvsnikhila/tvsnikhila/output/github-contribution-grid-snake.svg">
+  </picture>
+</p>
 
+<p align="center"><sub>Generated daily from my actual GitHub contributions.</sub></p>
 
-
+<p align="center">
+  <img src="assets/footer.svg" alt="Thanks for stopping by" width="100%">
+</p>
