@@ -24,13 +24,13 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>AI Legal Assistance </h3>
+      <h3> ⚖️ AI Legal Assistance </h3>
       <p>AI Legal Assistance is an AI-powered tool designed to support legal professionals, compliance teams, and researchers with document analysis, legal information retrieval, and drafting assistance..</p>
       <p><code>Agent Orchestration</code> <code>Advanced RAG</code> <code>LangChain</code> <code>n8n Automation</code> <code>OCR</code> <code>Python</code></p>
       <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>URL Shortener Service</h3>
+      <h3>AI Lead Management & Problem Analysis Agent</h3>
       <p>REST API with Base62 short codes, a Redis cache-aside layer in front of an indexed MySQL table, link expiry, and JUnit and Postman tests.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>MySQL</code> <code>JUnit</code> <code>Docker</code></p>
       <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
