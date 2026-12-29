@@ -9,6 +9,15 @@
   <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to Software Development Roles">
 </p>
 
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img
+    src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,dart,react,nextjs,nodejs,express,spring,fastapi,flutter,pytorch,tensorflow,sklearn,postgres,mysql,mongodb,firebase,redis,azure,aws,docker,linux,kafka,git,github,githubactions,postman,nginx,bash&perline=11"
+    width="100%"
+    alt="Programming languages, frameworks, AI/ML, databases, cloud, DevOps, Nginx and Bash"
+  />
+</p>
 
 ## 💜 About me
 
@@ -18,6 +27,8 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 - 🧪 I write tests for what I build (JUnit, pytest) and document my design decisions
 - 🤖 I use AI tools to move faster, and review and validate everything they produce
 - ♟️ Off-screen, I volunteer at FIDE-rated rapid chess tournaments at MIT Bengaluru
+
+
 
 ## 🔮 Featured projects
 
@@ -84,15 +95,7 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 
 
 
-## 🛠️ Tech Stack
 
-<p align="center">
-  <img
-    src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,dart,react,nextjs,nodejs,express,spring,fastapi,flutter,pytorch,tensorflow,sklearn,postgres,mysql,mongodb,firebase,redis,azure,aws,docker,linux,kafka,git,github,githubactions,postman,nginx,bash&perline=11"
-    width="100%"
-    alt="Programming languages, frameworks, AI/ML, databases, cloud, DevOps, Nginx and Bash"
-  />
-</p>
 
 
 ## Technical Skills
