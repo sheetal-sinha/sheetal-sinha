@@ -76,10 +76,10 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 
 | | |
 |---|---|
-| 💡 **CodeSecure 2025 by HackerEarth** | Developed a centralized SharePoint-based LMS with end-to-end workflows for employee certification management, learning resource distribution, enrollment, and progress tracking. |
+| 💡 **Winner CodeSecure 2025 by HackerEarth** | Developed a centralized SharePoint-based LMS with end-to-end workflows for employee certification management, learning resource distribution, enrollment, and progress tracking. |
 | 🧩 **150+ DSA problems** | Solved on LeetCode |
 | 🟪 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
-| ☕ **Complete Claude Code ** | Board Infinity (Coursera) |
+| ☕ **Al Coder: Complete Claude Code & Coding Agents Course** | Ligency, Ed Donner |
 | ☁️ **Azure AI Fundamentals** | Microsoft Azure |
 
 
