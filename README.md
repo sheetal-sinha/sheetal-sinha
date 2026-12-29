@@ -4,13 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sheetal-sinha-472a8a252/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Sheetal%20Sinha-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn — Sheetal Sinha">
-  </a>
-  <a href="mailto:sheetal14sinha123@gmail.com">
-    <img src="https://img.shields.io/badge/Email-sheetal14sinha123%40gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email — Sheetal Sinha">
-  </a>
-  <img src="https://img.shields.io/badge/Open%20to-SWE%20Roles-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to Software Engineering Roles">
+  <a href="https://www.linkedin.com/in/nikhila-tvs-534378366"><img src="https://img.shields.io/badge/LinkedIn-Sheetal_Sinha-7E57C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="sheetal14sinha123@gmail.com"><img src="https://img.shields.io/badge/Email-sheetal14sinha123@gmail.com-5B2A86?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-SWE_Internships-B39DDB?style=for-the-badge&labelColor=3E1F5C" alt="Open to Software Development Roles">
 </p>
 
 
@@ -28,9 +24,9 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3>Real-Time Messaging System</h3>
-      <p>Real-time messaging backend with JWT-authenticated WebSockets, Redis Pub/Sub for message brokering and PostgreSQL for persistence, with retries and delivery-state tracking.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>WebSockets</code> <code>Redis</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <h3>AI Legal Assistance </h3>
+      <p>AI Legal Assistance is an AI-powered tool designed to support legal professionals, compliance teams, and researchers with document analysis, legal information retrieval, and drafting assistance..</p>
+      <p><code>Agent Orchestration</code> <code>Advanced RAG</code> <code>LangChain</code> <code>n8n Automation</code> <code>OCR</code> <code>Python</code></p>
       <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
