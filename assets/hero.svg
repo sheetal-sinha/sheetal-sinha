@@ -1,4 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="TVS Nikhila — Backend Engineer · Java &amp; Spring Boot · Real-Time Systems">
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Sheetal Sinha — Backend Engineer · Java &amp; Spring Boot · Real-Time Systems">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#1E0F33"/>
@@ -28,63 +29,117 @@
       .dot { fill: #D1C4E9; }
       .pulse { animation: pulse 3s ease-in-out infinite; }
       .pulse2 { animation: pulse 3s ease-in-out 1.5s infinite; }
-      @keyframes pulse { 0%,100% { opacity: 0.35; } 50% { opacity: 0.85; } }
+      @keyframes pulse {
+        0%,100% { opacity: 0.35; }
+        50% { opacity: 0.85; }
+      }
       .flow { animation: flow 2.5s linear infinite; }
-      @keyframes flow { to { stroke-dashoffset: -40; } }
+      @keyframes flow {
+        to { stroke-dashoffset: -40; }
+      }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#bg)" stroke="#7E57C2" stroke-opacity="0.6" stroke-width="2"/>
-  <rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#glow)"/>
+  <!-- Background -->
+  <rect x="1" y="1" width="1198" height="338" rx="18"
+        fill="url(#bg)" stroke="#7E57C2"
+        stroke-opacity="0.6" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="338" rx="18"
+        fill="url(#glow)"/>
 
-  <!-- orbit ring -->
-  <circle cx="900" cy="170" r="140" fill="none" stroke="#B39DDB" stroke-opacity="0.15" stroke-width="1.5"/>
+  <!-- Orbit ring -->
+  <circle cx="900" cy="170" r="140"
+          fill="none" stroke="#B39DDB"
+          stroke-opacity="0.15" stroke-width="1.5"/>
 
-  <!-- sparkles -->
+  <!-- Sparkles -->
   <circle cx="830" cy="45" r="2" class="dot pulse"/>
   <circle cx="1130" cy="270" r="2.5" class="dot pulse2"/>
   <circle cx="780" cy="300" r="1.8" class="dot pulse"/>
   <circle cx="1100" cy="70" r="1.6" class="dot pulse2"/>
 
-  <!-- links -->
+  <!-- Links -->
   <path class="link flow" d="M760 105 Q 860 100 935 135"/>
   <path class="link flow" d="M935 135 Q 900 195 860 250"/>
   <path class="link flow" d="M860 250 Q 950 265 1030 245"/>
   <path class="link flow" d="M760 105 Q 780 200 860 250"/>
   <path class="link flow" d="M935 135 Q 1010 170 1030 245"/>
 
-  <!-- small travelling dots -->
+  <!-- Travelling dots -->
   <circle cx="815" cy="98" r="3.5" class="dot pulse"/>
   <circle cx="895" cy="200" r="3" class="dot pulse2"/>
   <circle cx="975" cy="258" r="3" class="dot pulse"/>
 
-  <!-- nodes -->
+  <!-- API node -->
   <g>
-    <circle cx="760" cy="105" r="20" class="halo pulse" filter="url(#soft)"/>
+    <circle cx="760" cy="105" r="20"
+            class="halo pulse" filter="url(#soft)"/>
     <circle cx="760" cy="105" r="13" class="node"/>
     <text x="760" y="78" text-anchor="middle" class="lbl">API</text>
   </g>
+
+  <!-- Pub/Sub node -->
   <g>
-    <circle cx="935" cy="135" r="20" class="halo pulse2" filter="url(#soft)"/>
+    <circle cx="935" cy="135" r="20"
+            class="halo pulse2" filter="url(#soft)"/>
     <circle cx="935" cy="135" r="13" class="node"/>
     <text x="935" y="108" text-anchor="middle" class="lbl">Pub/Sub</text>
   </g>
+
+  <!-- Cache node -->
   <g>
-    <circle cx="860" cy="250" r="20" class="halo pulse2" filter="url(#soft)"/>
+    <circle cx="860" cy="250" r="20"
+            class="halo pulse2" filter="url(#soft)"/>
     <circle cx="860" cy="250" r="13" class="node"/>
     <text x="860" y="285" text-anchor="middle" class="lbl">Cache</text>
   </g>
+
+  <!-- Database node -->
   <g>
-    <circle cx="1030" cy="245" r="20" class="halo pulse" filter="url(#soft)"/>
+    <circle cx="1030" cy="245" r="20"
+            class="halo pulse" filter="url(#soft)"/>
     <circle cx="1030" cy="245" r="13" class="node"/>
     <text x="1030" y="280" text-anchor="middle" class="lbl">DB</text>
   </g>
 
-  <!-- text -->
-  <text x="70" y="88" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="4" fill="#C7A6FF">HELLO, I'M</text>
-  <text x="68" y="150" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="url(#name)">TVS Nikhila</text>
-  <rect x="70" y="166" width="300" height="3" rx="1.5" fill="url(#rule)"/>
-  <text x="70" y="212" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="600" fill="#FFFFFF">Backend Engineer · Java &amp; Spring Boot · Real-Time Systems</text>
-  <text x="70" y="248" font-family="Consolas, 'Courier New', monospace" font-size="15" fill="#D1C4E9">$ building reliable APIs, caching layers &amp; message pipelines</text>
-  <text x="70" y="290" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#B39DDB">B.Tech CSE · Manipal Institute of Technology, Bengaluru</text>
+  <!-- Main text -->
+  <text x="70" y="88"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="15" font-weight="600"
+        letter-spacing="4" fill="#C7A6FF">
+    HELLO, I'M
+  </text>
+
+  <!-- Name -->
+  <text x="68" y="150"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="58" font-weight="800"
+        fill="url(#name)">
+    Sheetal Sinha
+  </text>
+
+  <!-- Accent line -->
+  <rect x="70" y="166" width="300" height="3"
+        rx="1.5" fill="url(#rule)"/>
+
+  <!-- Professional title -->
+  <text x="70" y="212"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="21" font-weight="600" fill="#FFFFFF">
+    Backend Engineer · Java &amp; Spring Boot · Real-Time Systems
+  </text>
+
+  <!-- Tagline -->
+  <text x="70" y="248"
+        font-family="Consolas, 'Courier New', monospace"
+        font-size="15" fill="#D1C4E9">
+    $ building reliable APIs, caching layers &amp; message pipelines
+  </text>
+
+  <!-- Education and batch -->
+  <text x="70" y="290"
+        font-family="'Segoe UI', Helvetica, Arial, sans-serif"
+        font-size="13" fill="#B39DDB">
+    B.Tech CSE · Manipal Institute of Technology, Bengaluru · Batch 2022–2026
+  </text>
 </svg>
