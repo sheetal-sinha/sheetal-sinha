@@ -79,9 +79,8 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 | 💡 **CodeSecure 2025 by HackerEarth** | Developed a centralized SharePoint-based LMS with end-to-end workflows for employee certification management, learning resource distribution, enrollment, and progress tracking. |
 | 🧩 **150+ DSA problems** | Solved on LeetCode |
 | 🟪 **NVIDIA DGX Training** (MAHE) | Kubernetes, GPU computing, LLMs |
-| ☕ **Fundamentals of Java Programming** | Board Infinity (Coursera) |
+| ☕ **Complete Claude Code ** | Board Infinity (Coursera) |
 | ☁️ **Azure AI Fundamentals** | Microsoft Azure |
-
 
 
 
@@ -89,27 +88,25 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,dart,react,nextjs,nodejs,express,spring,fastapi,flutter,pytorch,tensorflow,sklearn,postgres,mysql,mongodb,firebase,redis,azure,aws,docker,linux,kafka,git,github,githubactions,postman&perline=11"
+    src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,dart,react,nextjs,nodejs,express,spring,fastapi,flutter,pytorch,tensorflow,sklearn,postgres,mysql,mongodb,firebase,redis,azure,aws,docker,linux,kafka,git,github,githubactions,postman,nginx,bash&perline=11"
     width="100%"
-    alt="Full technology stack"
+    alt="Programming languages, frameworks, AI/ML, databases, cloud, DevOps, Nginx and Bash"
   />
 </p>
-
-
-**Additional Technologies:** LangChain · LangGraph · AutoGen · RAG · Azure AI Search · Vector Databases · BM25 · Semantic Search · Apache Kafka · WebSockets · JWT · OAuth 2.0 · MS2MS Authentication · LLM Guardrails · Prompt Injection Prevention · CI/CD · SharePoint Framework (SPFx) · Microsoft 365 Agents Toolkit · API Testing · Integration Testing · Regression Testing
 
 
 ## Technical Skills
 
 | Area | Technologies |
 |---|---|
-| **Programming Languages** | Python · Java · C · JavaScript · TypeScript · Dart · SQL |
-| **AI/ML & Gen AI** | Machine Learning · Deep Learning · NLP · LLMs · Agentic AI · AutoGen · LangChain · LangGraph · RAG · Hugging Face · PyTorch · TensorFlow · Scikit-learn |
-| **Backend & Frameworks** | FastAPI · Node.js · Express.js · Spring Boot · REST APIs · React.js · Next.js · Flutter |
-| **Databases & Search** | PostgreSQL · MySQL · MongoDB · Firebase · Azure AI Search · Vector Databases · BM25 · Semantic Search |
+| **Programming Languages** | Python · Java · C · C++ · JavaScript · TypeScript · Dart · SQL |
+| **AI/ML & Generative AI** | Machine Learning · Deep Learning · NLP · LLMs · Agentic AI · AutoGen · LangChain · LangGraph · RAG · Hugging Face · PyTorch · TensorFlow · Scikit-learn · LLM Guardrails · Prompt Injection Prevention |
+| **Backend & Frameworks** | FastAPI · Node.js · Express.js · Spring Boot · REST APIs · API Design · React.js · Next.js · Flutter · WebSockets |
+| **Databases & Search** | PostgreSQL · MySQL · MongoDB · Firebase · Redis · Azure AI Search · Vector Databases · BM25 · Semantic Search |
 | **Cloud & DevOps** | Microsoft Azure · AWS · Azure App Services · Docker · Linux · Git · GitHub · CI/CD |
-| **Messaging & Security** | Apache Kafka · WebSockets · JWT · OAuth 2.0 · MS2MS Authentication · LLM Guardrails · Prompt Injection Prevention |
-| **Testing & Tools** | API Testing · Integration Testing · Regression Testing · Postman · SharePoint Framework (SPFx) · Microsoft 365 Agents Toolkit |
+| **Messaging & Security** | Apache Kafka · JWT · OAuth 2.0 · MS2MS Authentication |
+| **Testing & Tools** | API Testing · Integration Testing · Regression Testing · Load Testing · JUnit · pytest · Postman · SharePoint Framework (SPFx) · Microsoft 365 Agents Toolkit |
+
 
 
 ## 📈 Contribution activity
