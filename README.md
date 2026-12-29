@@ -19,14 +19,13 @@
   />
 </p>
 
-## 💜 About me
+## 💜 About Me
 
-I'm a Computer Science undergraduate at **Manipal Institute of Technology, Bengaluru** (2024–2028) who enjoys the backend side of software: APIs, data stores and the plumbing that keeps systems fast and reliable.
+I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backend side of software: APIs, data stores and the plumbing that keeps systems fast and reliable.
 
-- 🔧 I build with **Java and Spring Boot**, and care about concurrency, caching and fault tolerance
-- 🧪 I write tests for what I build (JUnit, pytest) and document my design decisions
-- 🤖 I use AI tools to move faster, and review and validate everything they produce
-- ♟️ Off-screen, I volunteer at FIDE-rated rapid chess tournaments at MIT Bengaluru
+- 🔧 Passionate about building systems that combine Artificial Intelligence & Machine Learning to solve real-world problems.
+- 🧪  I write tests for what I build using pytest, validate integrations, and document design decisions.
+- 🤖 I leverage AI tools and agentic workflows to accelerate development, while reviewing, testing, and validating everything they produce.
 
 
 
@@ -42,7 +41,7 @@ I'm a Computer Science undergraduate at **Manipal Institute of Technology, Benga
     </td>
     <td width="33%" valign="top">
       <h3>AI Lead Management & Problem Analysis Agent</h3>
-      <p>REST API with Base62 short codes, a Redis cache-aside layer in front of an indexed MySQL table, link expiry, and JUnit and Postman tests.</p>
+      <p>AI lead management agent using LangChain and Gemini to validate inquiries, analyze urgency, score priorities, log leads in Google Sheets, and automate customer responses and team escalations.</p>
       <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>MySQL</code> <code>JUnit</code> <code>Docker</code></p>
       <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
