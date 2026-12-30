@@ -80,7 +80,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
 <p align="center"><b>More repositories</b></p>
 
 <p align="center">
-  <a href="https://github.com/tvsnikhila/PrimeStock"><img src="https://img.shields.io/badge/PrimeStock-B39DDB?style=for-the-badge&logo=github&logoColor=3E1F5C" alt="PrimeStock"></a>
+  <a href="https://github.com/sheetal-sinha/Internpro-internship-realestate-2025"><img src="https://img.shields.io/badge/Real Estate Management System-B39DDB?style=for-the-badge&logo=github&logoColor=3E1F5C" alt="PrimeStock"></a>
   <a href="https://github.com/tvsnikhila/hotel-management-system"><img src="https://img.shields.io/badge/Hotel_Management_System-9575CD?style=for-the-badge&logo=github&logoColor=white" alt="Hotel Management System"></a>
   <a href="https://github.com/tvsnikhila/SIH"><img src="https://img.shields.io/badge/SIH-7E57C2?style=for-the-badge&logo=github&logoColor=white" alt="SIH"></a>
 </p>
