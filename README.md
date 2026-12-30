@@ -63,7 +63,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <h3>Device & Method for Monitoring Blood Parameters of a User</h3>
       <p>Project Medisure is a Iot Based device that utilizes Semi-invasive technology coupled with a microcontroller Arduino Nano, to measure Blood glucose levels & Spo2 with precision. It is Mainly Researched & Implemented to target the Type 2 diabetes Patients to provide them with a Cost efficient solution for their record</p>
       <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
-      <p><a href="https://github.com/tvsnikhila/Engage_AI"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><a href="https://github.com/sheetal-sinha/Project-Medisure-Device-And-Method-For-Monitoring-Blood-Parameters-of-a-User./tree/main"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
       <h3> A Real Time Air Quality Forecasting Using Deep Learning and Optimization </h3>
