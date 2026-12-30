@@ -69,7 +69,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <h3> A Real Time Air Quality Forecasting Using Deep Learning and Optimization </h3>
       <p>This project uses historical environmental data to accurately forecast pollution levels. By employing the Jaya optimization algorithm for parameter tuning, it significantly improves prediction precision. Built with TensorFlow.js, it supports real-time, scalable, and efficient pollution monitoring, making it a powerful tool for proactive environment
 
-Resources
+
 </p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
       <p><a href="https://github.com/tvsnikhila/Krishi-Sakhi"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
