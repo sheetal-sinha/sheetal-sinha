@@ -72,7 +72,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
 
 </p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
-      <p><a href="https://github.com/tvsnikhila/Krishi-Sakhi"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><a href="https://github.com/sheetal-sinha/Pollution-Predictor-A-Real-Time-Air-Quality-Forecasting-using-Deep-Learning-and-Optimization-2025"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
   </tr>
 </table>
