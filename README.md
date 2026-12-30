@@ -49,7 +49,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <h3>CacheRAG — Hybrid Search RAG with In-Memory Semantic Cache</h3>
       <p>A hybrid RAG application combining Qdrant vector search, Elasticsearch BM25, Reciprocal Rank Fusion (RRF), and cross-encoder reranking, with semantic caching to reduce redundant retrievals, LLM calls, and response latency. Built using Python, FastAPI, and Sentence Transformers.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Pydantic</code> <code>pytest</code></p>
-      <p><a href="https://github.com/tvsnikhila/app-idea-interpreter"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><a href="https://github.com/sheetal-sinha/Advanced_RAG_Optimized"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
   </tr>
   <tr>
