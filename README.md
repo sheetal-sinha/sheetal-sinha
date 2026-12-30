@@ -34,7 +34,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
 <table>
   <tr>
     <td width="33%" valign="top">
-      <h3> ⚖️ AI Legal Assistance </h3>
+      <h3> AI Legal Assistance </h3>
       <p>AI Legal Assistance is an AI-powered tool designed to support legal professionals, compliance teams, and researchers with document analysis, legal information retrieval, and drafting assistance..</p>
       <p><code>Agent Orchestration</code> <code>Advanced RAG</code> <code>LangChain</code> <code>n8n Automation</code> <code>OCR</code> <code>Python</code></p>
       <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
@@ -46,22 +46,22 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>AI App Idea Interpreter</h3>
-      <p>Turns plain-language app ideas into validated technical specs using the OpenAI API, and automatically repairs malformed LLM output.</p>
+      <h3>CacheRAG — Hybrid Search RAG with In-Memory Semantic Cache</h3>
+      <p>A hybrid RAG application combining Qdrant vector search, Elasticsearch BM25, Reciprocal Rank Fusion (RRF), and cross-encoder reranking, with semantic caching to reduce redundant retrievals, LLM calls, and response latency. Built using Python, FastAPI, and Sentence Transformers.</p>
       <p><code>Python</code> <code>FastAPI</code> <code>OpenAI API</code> <code>Pydantic</code> <code>pytest</code></p>
       <p><a href="https://github.com/tvsnikhila/app-idea-interpreter"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
   </tr>
   <tr>
     <td width="33%" valign="top">
-      <h3>BizIntel: BI &amp; Analytics Platform</h3>
-      <p>End-to-end business intelligence platform: an automated ETL pipeline cleans messy CSV/Excel files into a PostgreSQL star schema, served through a FastAPI API to React dashboards with sales forecasting, customer segmentation, anomaly detection and explainable recommendations. 158 tests, 94.5% coverage.</p>
+      <h3> AI Chatbot Using Devlop RAG Model</h3>
+      <p>Developed an intelligent AI chatbot leveraging a Retrieval-Augmented Generation (RAG) pipeline. The system can understand user queries in natural language, retrieve relevant information from ingested documents, and generate accurate, context-aware responses. It supports PDF and text documents, applies OCR for scanned PDFs</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
       <p><a href="https://github.com/tvsnikhila/BizIntel"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>Engage AI</h3>
-      <p>Mood-based productivity assistant that suggests what to do next from your mood, exam schedule and tasks, with a gamified progress dashboard (XP, streaks) and an AI mood coach powered by Google Gemini.</p>
+      <h3>Project Medisure : Device & Method for Monitoring Blood Parameters of a User</h3>
+      <p>Project Medisure is a Iot Based device that utilizes Semi-invasive technology coupled with a microcontroller Arduino Nano, to measure Blood glucose levels & Spo2 (Oxygen Saturation in blood) with precision. It is Mainly Researched & Implemented to target the Type 2 diabetes Patients to provide them with a Cost efficient solution for their record</p>
       <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/tvsnikhila/Engage_AI"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
