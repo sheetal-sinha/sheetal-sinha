@@ -57,7 +57,7 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <h3> AI Chatbot Using Devlop RAG Model</h3>
       <p>Developed an intelligent AI chatbot leveraging a Retrieval-Augmented Generation (RAG) pipeline. The system can understand user queries in natural language, retrieve relevant information from ingested documents, and generate accurate, context-aware responses. It supports PDF and text documents, applies OCR for scanned PDFs</p>
       <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code> <code>scikit-learn</code> <code>Docker</code></p>
-      <p><a href="https://github.com/tvsnikhila/BizIntel"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><a href="https://github.com/sheetal-sinha/AI-chatbot"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>Device & Method for Monitoring Blood Parameters of a User</h3>
