@@ -37,13 +37,13 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <h3> AI Legal Assistance </h3>
       <p>AI Legal Assistance is an AI-powered tool designed to support legal professionals, compliance teams, and researchers with document analysis, legal information retrieval, and drafting assistance..</p>
       <p><code>Agent Orchestration</code> <code>Advanced RAG</code> <code>LangChain</code> <code>n8n Automation</code> <code>OCR</code> <code>Python</code></p>
-      <p><a href="https://github.com/tvsnikhila/real-time-distributed-messaging-system"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><a href="https://github.com/sheetal-sinha/AI_LANGCHAIN"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>AI Lead Management & Problem Analysis Agent</h3>
       <p>AI lead management agent using LangChain and Gemini to validate inquiries, analyze urgency, score priorities, log leads in Google Sheets, and automate customer responses and team escalations.</p>
-      <p><code>Java</code> <code>Spring Boot</code> <code>Redis</code> <code>MySQL</code> <code>JUnit</code> <code>Docker</code></p>
-      <p><a href="https://github.com/tvsnikhila/url-shortener-service"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
+      <p><code>Python</code> <code>n8n</code> <code>LangChain</code> <code>Postgres</code> <code>Gemini AI API</code> <code>Git</code></p>
+      <p><a href="https://github.com/sheetal-sinha/n8n-ai-lead-management-agent"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
       <h3>CacheRAG — Hybrid Search RAG with In-Memory Semantic Cache</h3>
@@ -60,14 +60,17 @@ I'm a CSE Graduate @**Manipal Institute of Technology** 26' who enjoys the backe
       <p><a href="https://github.com/tvsnikhila/BizIntel"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>Project Medisure : Device & Method for Monitoring Blood Parameters of a User</h3>
-      <p>Project Medisure is a Iot Based device that utilizes Semi-invasive technology coupled with a microcontroller Arduino Nano, to measure Blood glucose levels & Spo2 (Oxygen Saturation in blood) with precision. It is Mainly Researched & Implemented to target the Type 2 diabetes Patients to provide them with a Cost efficient solution for their record</p>
+      <h3>Device & Method for Monitoring Blood Parameters of a User</h3>
+      <p>Project Medisure is a Iot Based device that utilizes Semi-invasive technology coupled with a microcontroller Arduino Nano, to measure Blood glucose levels & Spo2 with precision. It is Mainly Researched & Implemented to target the Type 2 diabetes Patients to provide them with a Cost efficient solution for their record</p>
       <p><code>Python</code> <code>FastAPI</code> <code>SQLite</code> <code>Gemini API</code> <code>JavaScript</code></p>
       <p><a href="https://github.com/tvsnikhila/Engage_AI"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
     <td width="33%" valign="top">
-      <h3>Krishi Sakhi</h3>
-      <p>AI farming assistant for Kerala farmers with English/Malayalam voice translation, farm profiles, AI crop advisories and activity logging.</p>
+      <h3> A Real Time Air Quality Forecasting Using Deep Learning and Optimization </h3>
+      <p>This project uses historical environmental data to accurately forecast pollution levels. By employing the Jaya optimization algorithm for parameter tuning, it significantly improves prediction precision. Built with TensorFlow.js, it supports real-time, scalable, and efficient pollution monitoring, making it a powerful tool for proactive environment
+
+Resources
+</p>
       <p><code>Next.js</code> <code>TypeScript</code> <code>Genkit</code> <code>Google AI</code></p>
       <p><a href="https://github.com/tvsnikhila/Krishi-Sakhi"><img src="https://img.shields.io/badge/View_repo-%E2%86%92-7E57C2?style=flat-square&logo=github&logoColor=white&labelColor=3E1F5C" alt="View repository"></a></p>
     </td>
